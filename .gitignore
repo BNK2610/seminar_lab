@@ -1,0 +1,10 @@
+.env
+.env.local
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.venv/
+venv/
+dist/
+build/
+huong_dan/

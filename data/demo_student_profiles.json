@@ -1,0 +1,101 @@
+{
+  "profiles": [
+    {
+      "id": "student_nlp_beginner",
+      "name": "Minh",
+      "persona": "Sinh viên năm 2 muốn đi theo hướng NLP/LLM",
+      "current_courses_completed": [
+        "course_computational_thinking",
+        "course_programming_methodology",
+        "course_data_structures_algorithms",
+        "course_probability_statistics"
+      ],
+      "known_skills": [
+        "skill_algorithmic_thinking",
+        "skill_problem_decomposition",
+        "skill_python_programming",
+        "skill_data_structures",
+        "skill_probability_statistics"
+      ],
+      "target_goals": [
+        "goal_nlp_engineer",
+        "goal_llm_app_builder"
+      ],
+      "recommended_path": [
+        "course_machine_learning",
+        "course_deep_learning",
+        "course_nlp",
+        "course_generative_ai",
+        "course_llm_applications",
+        "course_course_project_dsai"
+      ],
+      "recommendation_rationale": "Minh đã có nền tảng lập trình, cấu trúc dữ liệu và xác suất thống kê. Lộ trình được đề xuất đi từ Học máy đến Học sâu, sau đó học NLP và LLM để đạt mục tiêu xây dựng ứng dụng AI ngôn ngữ."
+    },
+    {
+      "id": "student_rag_builder",
+      "name": "Lan",
+      "persona": "Sinh viên muốn xây dựng chatbot hỏi đáp theo tài liệu tiếng Việt",
+      "current_courses_completed": [
+        "course_computational_thinking",
+        "course_programming_methodology",
+        "course_data_structures_algorithms",
+        "course_knowledge_search",
+        "course_machine_learning"
+      ],
+      "known_skills": [
+        "skill_algorithmic_thinking",
+        "skill_python_programming",
+        "skill_data_structures",
+        "skill_knowledge_representation",
+        "skill_heuristic_search",
+        "skill_supervised_learning",
+        "skill_model_evaluation"
+      ],
+      "target_goals": [
+        "goal_rag_system_builder",
+        "goal_llm_app_builder"
+      ],
+      "recommended_path": [
+        "course_nlp",
+        "course_deep_learning",
+        "course_generative_ai",
+        "course_llm_applications",
+        "course_course_project_dsai"
+      ],
+      "recommendation_rationale": "Lan đã có nền tảng tìm kiếm và học máy. Để xây dựng hệ thống RAG, Lan cần bổ sung NLP, embedding, LLM application và kỹ năng triển khai trong đồ án."
+    },
+    {
+      "id": "student_ai_product",
+      "name": "Huy",
+      "persona": "Sinh viên muốn làm sản phẩm AI có tính ứng dụng",
+      "current_courses_completed": [
+        "course_computational_thinking",
+        "course_programming_methodology",
+        "course_data_structures_algorithms",
+        "course_probability_statistics",
+        "course_machine_learning",
+        "course_ai_systems_engineering"
+      ],
+      "known_skills": [
+        "skill_algorithmic_thinking",
+        "skill_python_programming",
+        "skill_data_structures",
+        "skill_probability_statistics",
+        "skill_supervised_learning",
+        "skill_model_evaluation",
+        "skill_ai_system_deployment"
+      ],
+      "target_goals": [
+        "goal_ai_system_engineer",
+        "goal_data_decision"
+      ],
+      "recommended_path": [
+        "course_data_mining",
+        "course_recommender_systems",
+        "course_llm_applications",
+        "course_course_project_dsai"
+      ],
+      "recommendation_rationale": "Huy đã có nền tảng học máy và kỹ nghệ hệ thống AI. Lộ trình đề xuất tăng khả năng xây dựng sản phẩm dữ liệu qua khai phá dữ liệu, hệ khuyến nghị, LLM application và đồ án tích hợp."
+    }
+  ]
+}

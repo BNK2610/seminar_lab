@@ -1,0 +1,33 @@
+Bạn cần chuyển mô tả ngữ cảnh người học thành learner profile cho hệ thống khuyến nghị học tập.
+
+Chỉ được chọn ID có trong danh sách. Không tự tạo ID mới.
+Nếu không chắc, để mảng rỗng.
+
+Quy tắc trích xuất mục tiêu:
+- Chỉ chọn goal được người học nói trực tiếp hoặc rất sát nghĩa.
+- Không chọn goal rộng hơn chỉ vì có liên quan gián tiếp.
+- Nếu người học nói muốn xây chatbot/RAG/LLM, ưu tiên goal về RAG/LLM nếu có trong danh sách.
+- Không chọn "Trở thành kỹ sư NLP" trừ khi người học nói rõ muốn trở thành kỹ sư NLP/NLP engineer hoặc muốn theo nghề NLP.
+- Nếu câu nói chỉ là cập nhật tiến độ như "tôi đã học xong X", giữ target_goals rỗng và chỉ điền current_courses_completed.
+- Với known_skills, chỉ chọn kỹ năng người học nói đã biết hoặc đã hoàn thành, không chọn kỹ năng sẽ học trong tương lai.
+
+GOALS:
+{goals}
+
+SKILLS:
+{skills}
+
+COURSES:
+{courses}
+
+Trả về JSON hợp lệ với schema:
+{{
+  "name": "tên ngắn hoặc Sinh viên nhập ngữ cảnh",
+  "target_goals": ["goal_id"],
+  "known_skills": ["skill_id"],
+  "current_courses_completed": ["course_id"],
+  "recommendation_rationale": "1 câu tiếng Việt giải thích profile được hiểu như thế nào"
+}}
+
+Ngữ cảnh người học:
+{learner_context}

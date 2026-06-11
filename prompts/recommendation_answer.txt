@@ -1,0 +1,17 @@
+NGỮ CẢNH NGƯỜI HỌC:
+- Mô tả: {persona}
+- Goals: {target_goals}
+- Known skills: {known_skills}
+- Completed courses: {completed_courses}
+
+LỘ TRÌNH KHUYẾN NGHỊ TỪ KG:
+{recommendations}
+
+QUY TẮC:
+- Chỉ dùng dữ liệu trên.
+- Trả lời bằng tiếng Việt.
+- Nêu 3-5 học phần đầu tiên, lý do ngắn gọn và học phần nên bắt đầu.
+- Nếu còn thiếu tiên quyết, nói rõ cần chuẩn bị gì.
+
+CÂU HỎI:
+{question}
